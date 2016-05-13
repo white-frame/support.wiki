@@ -16,5 +16,5 @@ wf()->add('my_function', function() {
 Anywhere you can run a registered helper :
 
 ```php
-wf()->view()->nest('view', 'other_view', []);
+wf()->view()->nest('view', 'other_view');
 ```
